@@ -1,0 +1,14 @@
+SUBMIT-READY — Solana Research Formula V6 DUAL-MODE CALM/STORM + CIRCUIT BREAKER
+Slug: u-cukimbekk-the-daily-solana-research-formula-6210d10f
+Bounty: The Daily Solana Research Formula, MIỄN PHÍ, quỹ $2, 10 ghế
+Hạn: 07:05 +07 09/12/2026 (2026-12-09T00:05:00Z). Vòng 2 cắt 23:05 +07 08/12/2026.
+
+REPO: https://github.com/nhutcuong100-bot/solana-formula-v6
+Repo tạo 2026-12-08T09:23:44Z (sau giờ mở 2026-12-08T00:05:00Z).
+Beacon root: makefun init đã chạy, anchor a26c8a7de7bc017d800b5cb6b1684fbf48f4a20e round 34639490.
+
+ENTRY: main.py (Python, không cần mạng lúc chạy) ghi một text duy nhất ra /output/entry.txt.
+Đã chạy thử: entry.txt ghi đúng, 587 ký tự (mục tiêu 480–590, giới hạn 1–600).
+Cơ chế W3: hai chế độ CALM/STORM chuyển bằng ngưỡng số có tên (|SOL 24h| 3%, DEX volume 1.5x avg 7d) + circuit breaker đóng băng alert lặp 2h sau page đầu, một lần leo thang duy nhất. Khác bản live cost-first (cadence trượt liên tục): chuyển chế độ nhị phân rạch ròi.
+
+KHÔNG tự submit — parent nộp sau panel.
